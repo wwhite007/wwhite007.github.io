@@ -1,58 +1,42 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <title>wwhite007 的个人主页</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White — AI 应用开发与算法研究</title>
+<meta name="description" content="White 的个人项目集，记录多智能体协作、检索增强、模型记忆与数据建模实践。">
+<link rel="stylesheet" href="style.css">
+<script defer src="portfolio.js"></script>
 </head>
-
-<body>
-    <div class="container">
-        <header class="site-header">
-            <h1>你好，我是 wwhite007</h1>
-            <p>这是我用 GitHub Pages 搭建的个人网站。</p>
-
-            <nav>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-            </nav>
-        </header>
-
-        <section id="about">
-            <h2>About</h2>
-            <p>在这里用 2-3 句话介绍你自己：方向、技能、目前在做什么。</p>
-        </section>
-
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="projects">
-                <div class="project">
-                <h3>Project A</h3>
-                <p>一句话介绍这个项目在做什么，你负责了什么。</p>
-                <a href="#">GitHub Repo</a>
-                </div>
-
-                <div class="project">
-                <h3>Project B</h3>
-                <p>一句话介绍这个项目的背景或技术亮点。</p>
-                <a href="#">GitHub Repo</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-            <ul>
-                <li><a href="https://github.com/wwhite007">GitHub</a></li>
-                <li><a href="mailto:your_email@example.com">Email</a></li>
-            </ul>
-        </section>
-
-
-        <footer>
-            <p>© 2025 wwhite007 · Built with GitHub Pages</p>
-        </footer>
-    </div>
-</body>
-</html>
+<body id="home">
+<header>
+<a class="brand" href="#home"><svg width="39" height="32" viewBox="0 0 39 32" aria-hidden="true"><path d="M4 6l7 20L19 7l7 19 9-21" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>White<span>.</span></a>
+<nav><a href="#home" aria-current="page">首页</a><a href="#work">项目</a><button id="bio">关于我</button></nav>
+<a class="github" href="https://github.com/wwhite007" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="19" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.6 8c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.9 1.1.9 2.2v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 0Z"/></svg>GitHub <span>↗</span></a>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<small><i></i> AI ENGINEER &amp; RESEARCHER</small>
+<h1>Hi, I’m White<span>.</span></h1>
+<h2>AI 应用开发 <b>×</b> 大模型研究</h2>
+<p>有应用数学背景，喜欢把算法做成能用的工具。<br>我关注智能体如何协作，也研究大模型如何记住信息。</p>
+<a class="action" href="#work">浏览项目 <span>↓</span></a>
+</div>
+<div class="portrait" aria-hidden="true">
+<div><img src="white.webp" alt=""></div>
+<svg viewBox="0 0 460 370" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M54 95q0 25-22 26 22 0 22 25 0-25 22-25-22-1-22-26Z" fill="#ff723e"/>
+<path d="M86 77v19m-9-9h18M404 235q0 19-17 20 17 1 17 20 0-19 17-20-17-1-17-20Z"/>
+<path stroke="#ff6633" stroke-width="5" d="M360 83l14-21m-1 34 25-10m-17 25 16 2"/>
+<path d="M17 263q49 44 85-2c21-27-12-36-16-10s41 50 74 51m-12-13 13 13-17 9"/>
+</svg></div>
+</section>
+<section id="work">
+<div class="bar"><h2>精选项目<span>.</span></h2><div id="filters" role="group" aria-label="筛选项目"></div></div>
+<div id="grid"></div>
+</section>
+</main>
+<footer>© 2026 White<a href="#home">回到顶部 ↑</a></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="关闭">×</button><article></article></dialog>
+</body></html>
