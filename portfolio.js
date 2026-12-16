@@ -49,6 +49,7 @@ projects.forEach(([type,title,brief,stack,question,method,detail],i)=>{
   const card=document.createElement('button');
   card.className='card';
   card.dataset.type=type;
+  card.style.setProperty('--tint',art[i][1]);
   card.style.setProperty('--bg',art[i][0]);
   card.innerHTML=`<span class="top">${icon(i)}<span class="arrow" aria-hidden="true">↗</span></span><strong>${title}</strong><span class="summary">${brief}</span>${tags(stack)}`;
   card.onclick=()=>show(title,tags(stack)+`<h3>核心问题</h3><p>${question}</p><h3>我的工作</h3><p>${method}</p><p>${detail}</p>`,i);
