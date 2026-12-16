@@ -3,35 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111827">
+<meta name="theme-color" content="#f3f0eb">
 <title>White — AI 应用开发与算法研究</title>
 <meta name="description" content="White 的个人项目集，记录多智能体协作、检索增强、模型记忆与数据建模实践。">
-<link rel="stylesheet" href="style.css?v=2">
-<script defer src="portfolio.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="portfolio.js?v=3"></script>
+<script defer src="room.js?v=3"></script>
 </head>
 <body id="home">
 <header>
 <a class="brand" href="#home"><svg width="39" height="32" viewBox="0 0 39 32" aria-hidden="true"><path d="M4 6l7 20L19 7l7 19 9-21" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>White<span>.</span></a>
-<nav><a href="#home" aria-current="page">首页</a><a href="#work">项目</a><button id="bio">关于我</button></nav>
+<nav><a href="#home" aria-current="page">陈列室</a><a href="#work">精选项目</a><button id="bio">关于我</button></nav>
 <a class="github" href="https://github.com/wwhite007" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="19" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.6 8c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.9 1.1.9 2.2v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 0Z"/></svg>GitHub <span>↗</span></a>
 </header>
 <main>
 <section class="hero">
-<div class="intro">
-<small><i></i> AI ENGINEER &amp; RESEARCHER</small>
-<h1>Hi, I’m <em>White</em><span>.</span></h1>
-<h2>AI 应用开发 <b>×</b> 大模型研究</h2>
-<p>有应用数学背景，喜欢把算法做成能用的工具。<br>我关注智能体如何协作，也研究大模型如何记住信息。</p>
-<a class="action" href="#work">浏览项目 <span>↓</span></a>
+<aside>
+<div class="profile">
+<img src="white.webp" alt="戴黑框眼镜、比着剪刀手的 White">
+<div><small>HELLO, I’M</small>
+<h1>White<span>.</span></h1>
+<strong>AI 应用开发 <b>×</b> 大模型研究</strong></div>
 </div>
-<div class="portrait" aria-hidden="true">
-<div><img src="white.webp" alt=""></div>
-<svg viewBox="0 0 460 370" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-<path d="M54 95q0 25-22 26 22 0 22 25 0-25 22-25-22-1-22-26Z" fill="#ff723e"/>
-<path d="M86 77v19m-9-9h18M404 235q0 19-17 20 17 1 17 20 0-19 17-20-17-1-17-20Z"/>
-<path stroke="#ffb579" stroke-width="5" d="M360 83l14-21m-1 34 25-10m-17 25 16 2"/>
-<path d="M17 263q49 44 85-2c21-27-12-36-16-10s41 50 74 51m-12-13 13 13-17 9"/>
-</svg></div>
+<p>有应用数学背景，喜欢把算法做成能用的工具。我关注智能体如何协作，也研究大模型如何记住信息。</p>
+<div class="interests"><span>AI Agents</span><span>LLM</span><span>Memory</span></div>
+<a class="action" href="#work">浏览项目 <span>↓</span></a>
+</aside>
+<div id="room">
+<div class="roomhead"><h2><svg viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h14V9M10 21v-7h4v7"/></svg>我的陈列室</h2><small>WHITE’S ROOM</small>
+<button id="sound" aria-label="音效" title="音效" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9Zm13 0q3 3 0 6m3-10q6 7 0 14"/><path class="slash" d="m3 3 18 18"/></svg></button>
+<button id="expand" aria-pressed="false" title="放大陈列室" aria-label="放大陈列室"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button></div>
+<div id="stage"></div>
+<div class="controls" id="objects" role="group" aria-label="和陈列室互动"></div>
+<div id="activity"><span id="message" role="status">点击我、小狗或房间里的物品，看看会发生什么。</span><div id="extra"></div></div>
+</div>
 </section>
 <section id="work">
 <div class="bar"><h2>精选项目<span>.</span></h2><div id="filters" role="group" aria-label="筛选项目"></div></div>
